@@ -127,6 +127,22 @@
     "art": 8,
     "video": 8
    }
+  },
+  {
+   "date": "2026-12-05",
+   "stars": 4,
+   "views": 3520,
+   "likes": 110,
+   "github_stars": 4,
+   "youtube_views": 69,
+   "bilibili_views": 3451,
+   "pixiv_bookmarks": 110,
+   "bilibili_followers": 30,
+   "works": {
+    "cs": 17,
+    "art": 8,
+    "video": 8
+   }
   }
  ]
 }

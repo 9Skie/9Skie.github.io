@@ -511,6 +511,22 @@
     "art": 8,
     "video": 8
    }
+  },
+  {
+   "date": "2026-12-29",
+   "stars": 4,
+   "views": 3535,
+   "likes": 159,
+   "github_stars": 4,
+   "youtube_views": 69,
+   "bilibili_views": 3466,
+   "pixiv_bookmarks": 159,
+   "bilibili_followers": 30,
+   "works": {
+    "cs": 18,
+    "art": 8,
+    "video": 8
+   }
   }
  ]
 }
